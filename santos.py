@@ -1,0 +1,1 @@
+a=format(input("ingrese ip:"))
